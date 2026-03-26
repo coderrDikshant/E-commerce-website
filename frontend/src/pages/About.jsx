@@ -12,7 +12,7 @@ const about = () => {
       <div className='my-10 flex flex-col md:flex-row gap-16'>
         <img className='w-full md:max-w-[450px]' src={assets.about_img} alt="" />
         <div className='flex flex-col justify-center gap-6 md:w-2/4'>
-            <p>Most people follow a tutorial to build a site; I built a platform to solve the "where did I put that receipt?" problem—then I turned it into this. Founded by Goutham A. S., this project began at the intersection of a  logic and a designer’s eye for aesthetics.</p>
+            <p>Most people follow a tutorial to build a site; I built a platform to solve the "where did I put that receipt?" problem—then I turned it into this. Founded by Dikshant jha, this project began at the intersection of a  logic and a designer’s eye for aesthetics.</p>
             <p>While the "Forever" brand was the starting point, the underlying engine—from the MERN stack integration to the AI-optimized asset pipeline—was engineered to prove that high-fashion retail can have high-performance code. I don't just ship products; I ship clean, maintainable, and scalable architecture.</p>
             <b className='text-gray-800'>Our Mission</b>
             <p>To empower our customers by providing an effortless shopping journey, featuring an exceptional and curated selection of products. </p>
